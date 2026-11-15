@@ -78,11 +78,11 @@ Total: about 1.55M rows. Every table's row count was checked against its source 
 
 **Sellers** (Question 10)
 
-![Sellers page](screenshots/03_sellers.png)
+![Sellers page](screenshots/03_seller.png)
 
 **Data model** (one-to-many relationships from orders, products and sellers into order_items)
 
-![Data model](screenshots/04_model.png)
+![Data model](screenshots/04_model_view.png)
 
 Every number on the dashboard was checked against the matching SQL result.
 

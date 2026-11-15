@@ -1,0 +1,36 @@
+{
+  "name": "Olist Dark Navy",
+  "dataColors": ["#4C8DFF", "#FFA24C", "#3DDBB0", "#B38CFF", "#FF6B6B", "#8FB4FF", "#7D8BA6", "#FFD166"],
+  "background": "#16213B",
+  "foreground": "#E6ECF8",
+  "tableAccent": "#4C8DFF",
+  "good": "#3DDBB0",
+  "neutral": "#FFA24C",
+  "bad": "#FF6B6B",
+  "maximum": "#4C8DFF",
+  "center": "#FFA24C",
+  "minimum": "#FF6B6B",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#FFFFFF" },
+    "title": { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#E6ECF8" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#E6ECF8" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#9AA8C4" }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0B1426" } }, "transparency": 0 }]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#16213B" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#2A3A5E" } }, "radius": 10 }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#E6ECF8" } }, "fontSize": 12, "fontFamily": "Segoe UI Semibold" }],
+        "legend": [{ "fontSize": 10, "labelColor": { "solid": { "color": "#9AA8C4" } } }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#9AA8C4" } }, "gridlineColor": { "solid": { "color": "#2A3A5E" } } }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#9AA8C4" } }, "gridlineColor": { "solid": { "color": "#2A3A5E" } } }]
+      }
+    }
+  }
+}

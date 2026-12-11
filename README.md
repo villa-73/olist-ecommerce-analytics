@@ -2,7 +2,8 @@
 
 I built this project to practice SQL, Excel and Power BI on a realistic dataset. It uses the [Olist Brazilian E-Commerce dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) from Kaggle, which covers about 100K orders from a Brazilian online marketplace between 2016 and 2018.
 
-I wanted to answer three practical questions: how fast is the business growing, how reliable is delivery, and which sellers drive revenue and which of them ship late.
+I focused on five business questions: monthly revenue and growth, top product categories, on-time delivery rate, delivery time by state, and top sellers and how reliably they ship.
+
 
 ## What I built
 
